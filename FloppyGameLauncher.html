@@ -67,6 +67,25 @@
             <p>Je voulais retrouver le geste d’insérer une disquette pour lancer quelque chose. Le jeu reste installé sur le PC. C’est le fichier sur la disquette qui indique quoi ouvrir. Une fois le lanceur fonctionnel sous Windows, j’ai voulu retrouver le même geste sous Debian.</p>
             <br>
 
+            <!-- DE WINDOWS À LINUX -->
+            <div aria-hidden="true">╔════════════════════╗</div>
+            <div role="heading" aria-level="2"><span aria-hidden="true">║ </span>DE WINDOWS À LINUX<span aria-hidden="true"> ║</span></div>
+            <div aria-hidden="true">╚════════════════════╝</div>
+            <p>J’ai commencé sous Windows avec PowerShell. Quand j’ai voulu refaire la même chose sous Debian, j’ai passé pas mal de temps à comprendre ce que le lecteur USB signalait à l’insertion et au retrait. Il arrivait même que des fichiers restent visibles après avoir retiré la disquette.</p>
+            <p>La version Linux est écrite en Bash et tourne avec un service systemd utilisateur. J’ai pu tester le lancement avec une vraie disquette et voir le jeu s’ouvrir dans Steam. J’ai aussi vérifié qu’il restait ouvert après l’arrêt du lanceur.</p>
+            <div>> <a href="https://github.com/exlorvea/FloppyGameLauncher/tree/main/FloppyGameLauncher_windows" class="index">Code source — Windows</a></div>
+            <div>> <a href="https://github.com/exlorvea/FloppyGameLauncher/tree/main/FloppyGameLauncher_linux" class="index">Code source — Linux</a></div>
+            <br>
+
+            <!-- EXEMPLE DE DISQUETTE -->
+            <div aria-hidden="true">╔══════════════════════╗</div>
+            <div role="heading" aria-level="2"><span aria-hidden="true">║ </span>EXEMPLE DE DISQUETTE<span aria-hidden="true"> ║</span></div>
+            <div aria-hidden="true">╚══════════════════════╝</div>
+            <p>Dans les premiers essais, il y avait un identifiant Steam. Plus tard, j’ai pu mettre un jeu et une page web sur la même disquette, avec une ligne par cible.</p>
+            <pre>target=steam://rungameid/1289310
+target=https://fr.wikipedia.org/</pre>
+            <br>
+
             <!-- COMPÉTENCES MOBILISÉES -->
             <div aria-hidden="true">╔════════════════════════╗</div>
             <div role="heading" aria-level="2"><span aria-hidden="true">║ </span>COMPÉTENCES MOBILISÉES<span aria-hidden="true"> ║</span></div>
@@ -88,20 +107,10 @@
             <div>> Git et GitHub pour le suivi du code et les versions publiées</div>
             <br>
 
-            <!-- EXEMPLE DE DISQUETTE -->
-            <div aria-hidden="true">╔══════════════════════╗</div>
-            <div role="heading" aria-level="2"><span aria-hidden="true">║ </span>EXEMPLE DE DISQUETTE<span aria-hidden="true"> ║</span></div>
-            <div aria-hidden="true">╚══════════════════════╝</div>
-            <p>Dans les premiers essais, il y avait un identifiant Steam. Plus tard, j’ai pu mettre un jeu et une page web sur la même disquette, avec une ligne par cible.</p>
-            <pre>target=steam://rungameid/1289310
-target=https://fr.wikipedia.org/</pre>
-            <br>
-
             <!-- BILAN / RETEX -->
             <div aria-hidden="true">╔═══════════════╗</div>
             <div role="heading" aria-level="2"><span aria-hidden="true">║ </span>BILAN / RETEX<span aria-hidden="true"> ║</span></div>
             <div aria-hidden="true">╚═══════════════╝</div>
-            <p>Sous Debian, une des surprises a été de voir des fichiers encore accessibles après avoir retiré la disquette. Les essais d’insertion et de retrait m’ont aidé à comprendre ce que le lecteur et le système signalaient réellement. J’ai aussi vérifié qu’en arrêtant le service, le jeu Steam déjà lancé restait ouvert.</p>
             <p>J’ai même fini par tester l’encodage de <code>game.txt</code> avec une vraie disquette. Pour vérifier que le lanceur acceptait un fichier UTF-8 avec BOM, j’y ai mis une adresse web. Wikipédia s’est ouvert.</p>
             <p>La version 2.0.0 réunit les lanceurs Windows et Linux. J’ai publié le code pour que chacun puisse s’en servir, le modifier ou en faire autre chose.</p>
             <div>> <a href="https://github.com/exlorvea/FloppyGameLauncher" class="index">Dépôt GitHub</a></div>
